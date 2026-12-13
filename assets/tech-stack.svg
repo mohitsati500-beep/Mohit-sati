@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="450" viewBox="0 0 1120 450" role="img" aria-labelledby="title desc">
+  <title id="title">Mohit Sati's tech stack and tools</title>
+  <desc id="desc">Programming languages, AI and machine learning tools, Generative AI learning, cybersecurity tools, backend, and platforms.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081225"/>
+      <stop offset="1" stop-color="#111c34"/>
+    </linearGradient>
+    <style>
+      .title{font:700 27px 'Segoe UI',Arial,sans-serif;fill:#f4f7ff}
+      .subtitle{font:400 14px 'Segoe UI',Arial,sans-serif;fill:#a9bad4}
+      .label{font:700 16px 'Segoe UI',Arial,sans-serif;fill:#dbeafe}
+      .chip{font:600 13px 'Segoe UI',Arial,sans-serif;fill:#edf4ff}
+      .note{font:400 13px 'Segoe UI',Arial,sans-serif;fill:#a9bad4}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1120" height="450" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1118" height="448" rx="25" fill="none" stroke="#2b3c5b" stroke-width="2"/>
+  <text class="title" x="36" y="48">MOHIT SATI · TECH STACK &amp; TOOLS</text>
+  <text class="subtitle" x="36" y="75">Computer Science Engineering · AI/ML · Software · Cybersecurity learning</text>
+
+  <g>
+    <rect x="28" y="104" width="520" height="142" rx="18" fill="#101b30" stroke="#293b59"/>
+    <text class="label" x="50" y="135">💻 Languages &amp; Web</text>
+    <rect x="48" y="155" width="92" height="36" rx="10" fill="#1c355a"/><text class="chip" x="94" y="178" text-anchor="middle">Python</text>
+    <rect x="150" y="155" width="76" height="36" rx="10" fill="#1c355a"/><text class="chip" x="188" y="178" text-anchor="middle">HTML</text>
+    <rect x="236" y="155" width="70" height="36" rx="10" fill="#1c355a"/><text class="chip" x="271" y="178" text-anchor="middle">CSS</text>
+    <rect x="316" y="155" width="124" height="36" rx="10" fill="#1c355a"/><text class="chip" x="378" y="178" text-anchor="middle">JavaScript</text>
+    <rect x="450" y="155" width="76" height="36" rx="10" fill="#1c355a"/><text class="chip" x="488" y="178" text-anchor="middle">Bash</text>
+  </g>
+
+  <g>
+    <rect x="572" y="104" width="520" height="142" rx="18" fill="#101b30" stroke="#293b59"/>
+    <text class="label" x="594" y="135">🤖 AI, ML &amp; Data</text>
+    <rect x="592" y="155" width="184" height="36" rx="10" fill="#5933a6"/><text class="chip" x="684" y="178" text-anchor="middle">Generative AI · exploring</text>
+    <rect x="786" y="155" width="112" height="36" rx="10" fill="#1c355a"/><text class="chip" x="842" y="178" text-anchor="middle">TensorFlow</text>
+    <rect x="908" y="155" width="78" height="36" rx="10" fill="#1c355a"/><text class="chip" x="947" y="178" text-anchor="middle">Keras</text>
+    <rect x="592" y="199" width="124" height="32" rx="9" fill="#1c355a"/><text class="chip" x="654" y="220" text-anchor="middle">scikit-learn</text>
+    <rect x="726" y="199" width="82" height="32" rx="9" fill="#1c355a"/><text class="chip" x="767" y="220" text-anchor="middle">Pandas</text>
+    <rect x="818" y="199" width="78" height="32" rx="9" fill="#1c355a"/><text class="chip" x="857" y="220" text-anchor="middle">NumPy</text>
+    <rect x="906" y="199" width="108" height="32" rx="9" fill="#1c355a"/><text class="chip" x="960" y="220" text-anchor="middle">Matplotlib</text>
+  </g>
+
+  <g>
+    <rect x="28" y="264" width="520" height="126" rx="18" fill="#101b30" stroke="#293b59"/>
+    <text class="label" x="50" y="295">🛡️ Cybersecurity Learning</text>
+    <rect x="48" y="315" width="110" height="36" rx="10" fill="#174b4c"/><text class="chip" x="103" y="338" text-anchor="middle">Burp Suite</text>
+    <rect x="168" y="315" width="110" height="36" rx="10" fill="#174b4c"/><text class="chip" x="223" y="338" text-anchor="middle">TryHackMe</text>
+    <rect x="288" y="315" width="128" height="36" rx="10" fill="#174b4c"/><text class="chip" x="352" y="338" text-anchor="middle">Hack The Box</text>
+    <rect x="426" y="315" width="100" height="36" rx="10" fill="#174b4c"/><text class="chip" x="476" y="338" text-anchor="middle">Kali Linux</text>
+  </g>
+
+  <g>
+    <rect x="572" y="264" width="520" height="126" rx="18" fill="#101b30" stroke="#293b59"/>
+    <text class="label" x="594" y="295">⚙️ Backend &amp; Platforms</text>
+    <rect x="592" y="315" width="102" height="36" rx="10" fill="#1c355a"/><text class="chip" x="643" y="338" text-anchor="middle">FastAPI</text>
+    <rect x="704" y="315" width="88" height="36" rx="10" fill="#1c355a"/><text class="chip" x="748" y="338" text-anchor="middle">Linux</text>
+    <rect x="802" y="315" width="88" height="36" rx="10" fill="#1c355a"/><text class="chip" x="846" y="338" text-anchor="middle">GitHub</text>
+  </g>
+
+  <text class="note" x="36" y="425">Learning by building · Generative AI is a current learning focus</text>
+</svg>
